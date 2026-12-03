@@ -1,5 +1,5 @@
 {
-  "name": "orido-webpay-server",
+  "name": "orido-flow-server",
   "version": "1.0.0",
   "type": "module",
   "scripts": {
@@ -7,7 +7,6 @@
   },
   "dependencies": {
     "cors": "^2.8.5",
-    "express": "^4.19.2",
-    "transbank-sdk": "^4.0.0"
+    "express": "^4.19.2"
   }
 }
