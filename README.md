@@ -1,1 +1,0 @@
-# orido-webpay
