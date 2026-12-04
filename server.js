@@ -66,8 +66,8 @@ async function calcularTotalRealFirestore(items) {
         cantidadTotal += cantidad;
     }
 
-    // Regla comercial ORIDO: envío gratis >= $29.990 o >= 3 unidades
-    const esEnvioGratis = subtotalReal >= 29990 || cantidadTotal >= 3;
+    // Regla comercial ORIDO: envío gratis >= $29.990
+    const esEnvioGratis = subtotalReal >= 29990;
     const envioReal = esEnvioGratis ? 0 : 3500;
     return subtotalReal + envioReal;
 }
