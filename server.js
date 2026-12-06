@@ -30,8 +30,8 @@ const FLOW_SECRET_KEY = process.env.FLOW_SECRET_KEY || '';
 const FLOW_API_URL = process.env.FLOW_ENV === 'production'
     ? 'https://www.flow.cl/api'
     : 'https://sandbox.flow.cl/api';
-
-const PUBLIC_SERVER_URL = process.env.PUBLIC_SERVER_URL || 'https://orido-webpay.onrender.com';
+const rawServerUrl = (process.env.PUBLIC_SERVER_URL || 'https://orido-webpay.onrender.com').trim().replace(/\/+$/, '');
+const PUBLIC_SERVER_URL = rawServerUrl.startsWith('http') ? rawServerUrl : `https://${rawServerUrl}`;
 
 // Firma HMAC-SHA256 exigida por la API de Flow.cl
 function firmarParametrosFlow(params) {
